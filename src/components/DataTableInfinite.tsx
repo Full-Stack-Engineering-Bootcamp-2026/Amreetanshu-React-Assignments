@@ -22,7 +22,7 @@ const DataTableInfinite = () => {
     fetch(`https://rickandmortyapi.com/api/character?page=${page}`)
       .then((res) => res.json())
       .then((res) =>
-        setData((prev) => [...prev, ...res.results]) // append data
+        setData((prev) => [...prev, ...res.results]) 
       )
   }, [page])
 

@@ -7,8 +7,17 @@ import {
 
 import { Link, useLocation } from "react-router-dom"
 import { MdDashboard } from "react-icons/md"
-import { AiOutlineShopping, AiOutlineUser } from "react-icons/ai"
+import {  AiOutlineUser } from "react-icons/ai"
 import { MdKeyboardArrowDown } from "react-icons/md"
+import { PiCardholderLight } from "react-icons/pi";
+import { IoPieChartSharp } from "react-icons/io5";
+import { BsFillMenuButtonWideFill } from "react-icons/bs";
+import { FaDatabase } from "react-icons/fa";
+import { TbTableSpark } from "react-icons/tb";
+
+
+
+
 
 import {
   DropdownMenu,
@@ -47,32 +56,32 @@ export default function AppSidebar() {
           </Link>
 
           <Link to="/files" className={getClass("/products")}>
-            <AiOutlineShopping className="h-5 w-5" />
+            <AiOutlineUser className="h-5 w-5" />
             Forms
           </Link>
 
           <Link to="/cards" className={getClass("/cards")}>
-            <AiOutlineUser className="h-5 w-5" />
+            <PiCardholderLight className="h-5 w-5" />
             Cards
           </Link>
 
           <Link to="/chart" className={getClass("/buttons")}>
-            <AiOutlineUser className="h-5 w-5" />
+            <IoPieChartSharp className="h-5 w-5" />
             Charts
           </Link>
 
           <Link to="/buttons" className={getClass("/buttons")}>
-            <AiOutlineUser className="h-5 w-5" />
+            <BsFillMenuButtonWideFill className="h-5 w-5" />
             Buttons
           </Link>
 
           <Link to="/modals" className={getClass("/modals")}>
-            <AiOutlineUser className="h-5 w-5" />
+            <FaDatabase className="h-5 w-5" />
             Modals
           </Link>
 
           <Link to="/table" className={getClass("/users")}>
-            <AiOutlineUser className="h-5 w-5" />
+            <TbTableSpark className="h-5 w-5" />
             Tables
           </Link>
 
@@ -93,16 +102,16 @@ export default function AppSidebar() {
                 <Link to="/login">Login</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link to="/create-account">Create Account</Link>
+                <Link to="/create">Create Account</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link to="/forgot-password">Forgot Password</Link>
+                <Link to="/forgot">Forgot Password</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link to="/404">404 Page</Link>
+                <Link to="/error">404 Page</Link>
               </DropdownMenuItem>
               <DropdownMenuItem asChild>
-                <Link to="/blank">Blank Page</Link>
+                <Link to="/detail">Blank Page</Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
